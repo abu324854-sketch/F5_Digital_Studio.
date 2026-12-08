@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="F5 Digital Studio — bizneslar uchun veb-saytlar, Telegram botlar va raqamli yechimlar.">
+  <title>F5 Digital Studio — Raqamli yechimlar</title>
+  <style>
+    :root{--bg:#070d1b;--panel:#101b31;--panel2:#0c1629;--text:#f5f8ff;--muted:#aab8d0;--blue:#168bff;--cyan:#20d4ef;--line:rgba(148,183,235,.18);--radius:20px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 80% 10%,#102d61 0,transparent 30%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(7,13,27,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:-.5px}.logo{font-size:27px;font-weight:950;font-style:italic;color:var(--cyan);letter-spacing:-3px}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:1.2px}
+    nav{display:flex;gap:25px;color:#d7e2f5;font-size:14px}nav a:hover,.muted-link:hover{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:999px;background:linear-gradient(110deg,#176dff,#12c5e7);color:white;font-weight:750;border:0;cursor:pointer;box-shadow:0 8px 30px #087dff35}.btn.secondary{background:transparent;border:1px solid #8196b7;box-shadow:none}.menu{display:none;background:none;color:white;border:1px solid var(--line);padding:8px 12px;border-radius:10px;font-size:20px}
+    .hero{padding:78px 0 72px;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:35px;align-items:center}.eyebrow{display:inline-flex;padding:7px 13px;border:1px solid #1d8ab5;border-radius:30px;color:#b8f6ff;background:#0d2940;font-size:13px;font-weight:700}.hero h1{font-size:clamp(38px,5.5vw,66px);line-height:1.08;letter-spacing:-2.5px;margin:20px 0}.gradient{background:linear-gradient(90deg,#168bff,#20d4ef);background-clip:text;color:transparent}.lead{color:#c0cce0;font-size:18px;max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-art{border:1px solid var(--line);border-radius:26px;overflow:hidden;background:linear-gradient(140deg,#112c59,#081326);box-shadow:0 20px 80px #006cff25}.hero-art img{display:block;width:100%;height:auto}.placeholder-art{padding:50px 25px;text-align:center}.code-icon{font-size:75px;color:var(--cyan);font-weight:900}.placeholder-art p{color:var(--muted)}
+    section{padding:65px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 32px}.kicker{color:var(--cyan);font-weight:800;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}.section-head h2{font-size:clamp(28px,4vw,42px);line-height:1.15;margin:8px 0}.section-head p,.muted{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,#12203a,#0b1426);min-height:190px}.ico{font-size:27px}.card h3{margin:12px 0 6px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about-box{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:linear-gradient(145deg,#13264a,#0b1426)}.about-box h3{font-size:25px;margin:0 0 10px}.pill-list{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.pill{font-size:12px;color:#bdefff;border:1px solid #216d91;border-radius:30px;padding:6px 10px}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--panel2)}.project-visual{height:145px;display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#1d75c8,#101d3b 65%);font-size:36px;font-weight:900;color:#c5f6ff}.project:nth-child(2) .project-visual{background:radial-gradient(circle at 50% 30%,#4a3da8,#111a3a 65%)}.project:nth-child(3) .project-visual{background:radial-gradient(circle at 50% 30%,#087f88,#101d3b 65%)}.project-info{padding:17px}.project-info p{margin:4px 0;color:var(--muted);font-size:13px}.tag{font-size:11px;color:#ffd889}
+    .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.price-card{padding:23px;border:1px solid var(--line);border-radius:18px;background:#0e192d}.price-card h3{margin:0}.price{font-size:25px;font-weight:850;margin:12px 0;color:var(--cyan)}.price-card p{color:var(--muted);font-size:14px}
+    .contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:25px}.contact-panel,.form-panel{padding:26px;border:1px solid var(--line);border-radius:20px;background:#0e192d}.contact-panel p{color:var(--muted)}label{display:block;font-size:13px;color:#c8d5e8;margin:12px 0 5px}input,select,textarea{width:100%;padding:12px 13px;border-radius:11px;border:1px solid #314361;background:#091326;color:white;font:inherit}textarea{min-height:110px;resize:vertical}form .btn{margin-top:15px;width:100%}.note{font-size:12px;color:#8fa2c1}
+    footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){nav{display:none;position:absolute;top:76px;left:0;right:0;padding:18px 4%;background:#091326;border-bottom:1px solid var(--line);flex-direction:column;gap:14px}nav.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero{padding:55px 0}.hero-grid,.about,.contact{grid-template-columns:1fr}.hero-art{order:2}.cards,.projects,.pricing{grid-template-columns:1fr 1fr}}
+    @media(max-width:520px){.cards,.projects,.pricing{grid-template-columns:1fr}.hero h1{letter-spacing:-1.5px}.lead{font-size:16px}.nav{height:68px}nav{top:68px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="logo">F5</span><span>F5 Digital<small>STUDIO</small></span></a>
+    <nav id="nav">
+      <a href="#home">Bosh sahifa</a><a href="#about">Biz haqimizda</a><a href="#services">Xizmatlar</a><a href="#portfolio">Portfolio</a><a href="#prices">Narxlar</a><a href="#contact">Aloqa</a>
+    </nav>
+    <a class="btn" href="#contact">Buyurtma ber ↗</a>
+    <button class="menu" id="menu" aria-label="Menyuni ochish">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">✦ Farg‘onadan raqamli yechimlar</span>
+        <h1>F5 Digital Studio<br>Biznesingiz uchun <span class="gradient">raqamli kelajak.</span></h1>
+        <p class="lead">Biznesingizga mos veb-saytlar, Telegram botlar va raqamli tizimlar yaratamiz. G‘oyangizni birgalikda amalga oshiramiz.</p>
+        <div class="actions"><a class="btn" href="#services">Xizmatlarimiz →</a><a class="btn secondary" href="#portfolio">Portfolio ko‘rish</a></div>
+      </div>
+      <div class="hero-art">
+        <img src="assets/f5-hero-concept.png" alt="F5 Digital Studio uchun konsept dizayn" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <div class="placeholder-art" style="display:none"><div class="code-icon">&lt;/&gt;</div><h3>G‘oyadan — tayyor mahsulotgacha</h3><p>Web • Bots • Digital solutions</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">Xizmatlarimiz</span><h2>Nimalar yaratamiz?</h2><p>Biznes jarayonlarini soddalashtiradigan va mijozlaringizga qulaylik yaratadigan raqamli mahsulotlar.</p></div>
+      <div class="cards">
+        <article class="card"><div class="ico">🌐</div><h3>Veb-saytlar</h3><p>Kompaniya sayti, landing page, katalog va internet-do‘konlar.</p></article>
+        <article class="card"><div class="ico">🤖</div><h3>Telegram botlar</h3><p>Buyurtma qabul qilish, savol-javob va avtomatlashtirish botlari.</p></article>
+        <article class="card"><div class="ico">📱</div><h3>Mobil ilovalar</h3><p>Biznes g‘oyangiz uchun Android va iOS ilovalar.</p></article>
+        <article class="card"><div class="ico">⚙️</div><h3>Biznes tizimlari</h3><p>Buyurtma, mijoz va ombor hisobini yuritish yechimlari.</p></article>
+        <article class="card"><div class="ico">🎨</div><h3 UI/UX dizayn</h3><p>Sayt va ilovalar uchun tushunarli, zamonaviy interfeys.</p></article>
+        <article class="card"><div class="ico">🛠️</div><h3>Texnik yordam</h3><p>Ishga tushirish, yangilash va kelishilgan texnik qo‘llab-quvvatlash.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div><span class="kicker">Biz haqimizda</span><h2>Biz — F5 Digital Studio</h2><p class="muted">Biz Farg‘ona viloyatida tashkil etilayotgan yosh IT-jamoamiz. Maqsadimiz — tadbirkorlar va tashkilotlarga zamonaviy raqamli yechimlar yaratish. Har bir loyihani mijoz ehtiyojini tushunishdan boshlaymiz.</p><div class="pill-list"><span class="pill">Mas'uliyat</span><span class="pill">Jamoaviy ish</span><span class="pill">O‘sish</span><span class="pill">Sifat</span></div></div>
+      <div class="about-box"><h3>G‘oyangiz bormi?</h3><p class="muted">Uni rejalashtirish, dizayn qilish va ishlab chiqish jarayonida siz bilan birga ishlaymiz.</p><a class="btn" href="#contact">Biz bilan bog‘laning →</a></div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">Portfolio</span><h2>Namunaviy loyihalar</h2><p>Quyidagi kartalar hozircha demo g‘oyalar. Haqiqiy mijoz ishlari bajarilgach, ularni shu yerga joylaymiz.</p></div>
+      <div class="projects">
+        <article class="project"><div class="project-visual">WEB</div><div class="project-info"><span class="tag">DEMO LOYIHA</span><h3>Biznes sayti</h3><p>Kompaniya xizmatlari va aloqa sahifasi.</p></div></article>
+        <article class="project"><div class="project-visual">BOT</div><div class="project-info"><span class="tag">DEMO LOYIHA</span><h3>Buyurtma boti</h3><p>Telegram orqali buyurtma qabul qilish konsepti.</p></div></article>
+        <article class="project"><div class="project-visual">APP</div><div class="project-info"><span class="tag">DEMO G‘OYA</span><h3>Mobil ilova</h3><p>Mahsulot va xizmatlar katalogi konsepti.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">Narxlar</span><h2>Loyihaga mos narx</h2><p>Har bir buyurtma hajmi va funksiyalariga qarab alohida baholanadi.</p></div>
+      <div class="pricing">
+        <article class="price-card"><h3>Start sayt</h3><div class="price">Kelishiladi</div><p>Bir sahifali tanishtiruv sayti yoki landing page.</p><a class="muted-link" href="#contact">Narx so‘rash →</a></article>
+        <article class="price-card"><h3>Telegram bot</h3><div class="price">Kelishiladi</div><p>Oddiy buyurtma va murojaat qabul qilish boti.</p><a class="muted-link" href="#contact">Narx so‘rash →</a></article>
+        <article class="price-card"><h3>Maxsus loyiha</h3><div class="price">Hisob-kitob asosida</div><p>Murakkab sayt, tizim yoki mobil ilova.</p><a class="muted-link" href="#contact">Muhokama qilish →</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">Aloqa</span><h2>Loyihangizni muhokama qilaylik</h2><p>Qisqacha ma'lumot qoldiring. Tugmani bosganda so‘rovingiz Telegram orqali yuborishga tayyorlanadi.</p></div>
+      <div class="contact">
+        <div class="contact-panel"><h3>F5 Digital Studio</h3><p>📍 Farg‘ona viloyati, O‘zbekiston</p><p>💬 Telegram orqali bog‘lanish</p><p class="note">Telegram username hali qo‘shilmagan. Ishga tushirishdan oldin o‘z username yoki telefon raqamingizni kiriting.</p></div>
+        <div class="form-panel">
+          <form id="orderForm">
+            <label for="name">Ismingiz</label><input id="name" required placeholder="Ismingizni kiriting">
+            <label for="service">Qaysi xizmat kerak?</label><select id="service"><option>Veb-sayt</option><option>Telegram bot</option><option>Mobil ilova</option><option>Boshqa loyiha</option></select>
+            <label for="details">Loyiha haqida</label><textarea id="details" placeholder="Qanday sayt yoki ilova kerakligini yozing"></textarea>
+            <button class="btn" type="submit">So‘rovni Telegramda yuborish ↗</button>
+            <p class="note">Bu demo forma. Telegram ochilib, xabar matni tayyor bo‘ladi; yuborishni o‘zingiz tasdiqlaysiz.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> F5 Digital Studio. Barcha huquqlar himoyalangan.</span><span>Farg‘ona viloyati, O‘zbekiston</span><span>Web • Bots • Digital</span></div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const menu = document.getElementById('menu'), nav = document.getElementById('nav');
+  menu.addEventListener('click',()=>nav.classList.toggle('open'));
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+  document.getElementById('orderForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    const name=document.getElementById('name').value.trim();
+    const service=document.getElementById('service').value;
+    const details=document.getElementById('details').value.trim();
+    const message=`Assalomu alaykum! F5 Digital Studio xizmatiga buyurtma bermoqchiman.%0AIsm: ${encodeURIComponent(name)}%0AXizmat: ${encodeURIComponent(service)}%0ALoyiha: ${encodeURIComponent(details)}`;
+    window.open('https://t.me/share/url?url=&text='+message,'_blank','noopener');
+  });
+</script>
+</body>
+</html>
